@@ -52,12 +52,19 @@ Print the value of d with the label "d:".
 Program:
 
 a=0==True
+
 b=False==False 
+
 c=True+True
+
 d=False+9
+
 print("a is",a)
+
 print("b is",b)
+
 print("c:",c)
+
 print("d:",d)
 
 Output:
@@ -82,8 +89,11 @@ Print the character 'a'.
 Program:
 
 x='T'
+
 y='a'
+
 print(x)
+
 print(y)
 
 Output:
@@ -112,10 +122,15 @@ Print the imaginary part of x using x.imag.
 Program:
 
 a=int(input())
+
 b=int(input())
+
 x=complex(a,b)
+
 print(x)
+
 print(float(x.real))
+
 print(float(x.imag))
 
 Output:
@@ -141,6 +156,7 @@ Print the value stored in the variable.
 Program:
 
 men_stepped_on_the_moon=int(input())
+
 print(men_stepped_on_the_moon)
 
 Output:
