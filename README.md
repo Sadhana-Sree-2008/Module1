@@ -15,6 +15,7 @@ if a%2==0:
     print("EVEN")
 else:
     print("ODD")
+
 Output
 
 <img width="237" height="177" alt="image" src="https://github.com/user-attachments/assets/636fb7f8-2cfd-4082-ba9a-01f7d1d8c881" />
@@ -44,7 +45,9 @@ print("a is",a)
 print("b is",b)
 print("c:",c)
 print("d:",d)
+
 Output
+
 <img width="337" height="230" alt="image" src="https://github.com/user-attachments/assets/ff5ece1b-2b5b-47f5-bab5-c1c7985f48fa" />
 
 Result
@@ -62,7 +65,9 @@ x='T'
 y='a'
 print(x)
 print(y)
+
 Output
+
 <img width="93" height="147" alt="image" src="https://github.com/user-attachments/assets/af6bfc26-afe3-41d4-82e1-a5ef75261ba7" />
 
 Result
@@ -86,7 +91,9 @@ x=complex(a,b)
 print(x)
 print(float(x.real))
 print(float(x.imag))
+
 Output
+
 <img width="462" height="306" alt="image" src="https://github.com/user-attachments/assets/53bd05c3-92d8-4fcb-ae7c-027affb0cf8a" />
 
 Result
@@ -103,7 +110,9 @@ Print the value stored in the variable.
 🧾 Program
 men_stepped_on_the_moon=int(input())
 print(men_stepped_on_the_moon)
+
 Output
+
 <img width="347" height="207" alt="image" src="https://github.com/user-attachments/assets/b884df0e-eda4-406f-b405-5c41310f5ee8" />
 
 Result
