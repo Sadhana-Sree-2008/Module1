@@ -16,6 +16,7 @@ if a%2==0:
 else:
     print("ODD")
 Output
+
 <img width="237" height="177" alt="image" src="https://github.com/user-attachments/assets/636fb7f8-2cfd-4082-ba9a-01f7d1d8c881" />
 
 Result
